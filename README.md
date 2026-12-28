@@ -1,4 +1,4 @@
-# DevShelf
+# Dennis sorochi tech1
 
 A responsive web development resource hub with HTML, CSS and JavaScript guides, a color palette generator, a contrast checker and a JSON formatter.
 
