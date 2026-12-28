@@ -80,6 +80,7 @@ h1{font-size:clamp(39px,4.3vw,70px);line-height:1.04;letter-spacing:-.065em;marg
 .open-card:hover{color:var(--accent)}.open-card svg{width:15px;height:15px}
 .empty{color:var(--muted);padding:25px;border:1px dashed var(--line);border-radius:12px}
 footer{padding:20px clamp(24px,4vw,64px) 25px;color:#8290a0;font:11px var(--mono);max-width:1500px;margin:auto}footer span{color:var(--accent)}
+.repo-link{color:var(--accent);text-decoration:underline;text-underline-offset:3px}.repo-link:hover{color:#d7ff91}
 dialog{width:min(660px,calc(100% - 28px));max-height:85vh;overflow:auto;background:#19222d;color:var(--text);border:1px solid #41505e;border-radius:18px;padding:22px 25px 26px;box-shadow:0 25px 80px #0008}
 dialog::backdrop{background:#080c12bb;backdrop-filter:blur(4px)}
 .dialog-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:9px}.dialog-top .eyebrow{color:var(--accent)}
